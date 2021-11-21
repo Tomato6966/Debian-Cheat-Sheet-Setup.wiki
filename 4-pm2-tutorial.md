@@ -13,12 +13,12 @@
 - It is really simple and based on a schema: <kbd>pm2 [command] [ID/NAMESPACE/all]</kbd>
 
 # Starting a process
-- 1. go into the folder of the process you want to start
-- 2. type: <kbd>pm2 start index.js</kbd> (replace index.js with the file you want to start), 
-- 3. This also works: <kbd>pm2 start .</kbd>
-- 4. <kbd>pm2 start index.js --name My_Custom_Name_Process</kbd> (replace My_Custom_Name_Process with your wished process Name, NO SPACES ALLOWED)
+- go into the folder of the process you want to start
+- type: <kbd>pm2 start index.js</kbd> (replace index.js with the file you want to start), 
+- This also works: <kbd>pm2 start .</kbd>
+- <kbd>pm2 start index.js --name My_Custom_Name_Process</kbd> (replace My_Custom_Name_Process with your wished process Name, NO SPACES ALLOWED)
 - the #4 option is very recommended, because it gives your process a name which is shown in <kbd>pm2 list</kbd>
-- 5. You can also start already stopped processes: <kbd>pm2 start ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 start 1</kbd>
+- You can also start already stopped processes: <kbd>pm2 start ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 start 1</kbd>
 
 # Showing all Processes
 - type: <kbd>pm2 list</kbd>
@@ -32,19 +32,19 @@
 - <kbd>pm2 show ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 show 1</kbd>
 
 # Stopping a Process
-- 1. <kbd>pm2 stop ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 stop 1</kbd>
-- 2. <kbd>pm2 stop all</kbd> (this stops all processes)
+- <kbd>pm2 stop ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 stop 1</kbd>
+- <kbd>pm2 stop all</kbd> (this stops all processes)
 - You could also use the process name for this Command, but is not suggested..
 
 # Deleting a Process
-- 1. <kbd>pm2 delete ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 delete 1</kbd>
-- 2. <kbd>pm2 delete all</kbd> (this deletes all processes)
+- <kbd>pm2 delete ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 delete 1</kbd>
+- <kbd>pm2 delete all</kbd> (this deletes all processes)
 - You could also use the process name for this Command, but is not suggested..
 
 # Restarting a Process
 - This restarts a process, if it's already started / stopped
-- 1. <kbd>pm2 restart ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 restart 1</kbd>
-- 2. <kbd>pm2 restart all</kbd> (this restarts all processes)
+- <kbd>pm2 restart ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 restart 1</kbd>
+- <kbd>pm2 restart all</kbd> (this restarts all processes)
 
 # Watching all Processes
 - You can either use the [Website Dashboard](https://app.pm2.io/#/register), but this only monitors / shows up to 5 processes (for free)
@@ -53,7 +53,7 @@
 # Showing Logs 
 - type: <kbd>pm2 log</kbd>, this will show all pm2 logs of all processes including the process name of each process + a few older log lines
 - To few the logs of a specific process type:
-- 1. <kbd>pm2 log ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 log1</kbd>
+- <kbd>pm2 log ID</kbd> (replace the ID with the PROCESS Id which you get from <kbd>pm2 list</kbd>, for example: <kbd>pm2 log1</kbd>
 
 # Restarting the System, but keeping the processes?
 - Very simple, before the restart type: <kbd>pm2 save</kbd>
@@ -70,17 +70,17 @@
 - <kbd>pm2 reset all</kbd> This resets the id, because if you deleted a process, the id don't change
 
 # Other Useful Options:
-- 1. <kbd>pm2 start index.js --name Process_Name</kbd> gives the process a specific name
-- 2. <kbd>pm2 start index.js --max-memory-restart 2G</kbd> change the maximum allowed memory, before the process restarts (default 100M / 1G)
-- 3. <kbd>pm2 start index.js --cron-restart="0 0 * * *"</kbd> Restart the process every day at 0:0 , using [cronjob](--cron-restart="0 0 * * *") rules...
-- 4. <kbd>pm2 start index.js --watch</kbd> This auto restarts a process, on file changes
-- 5. <kbd>pm2 start index.js --restart-delay=3000</kbd> Set a delay between auto restart with the Restart Delay strategy
-- 6. <kbd>pm2 start index.js --no-autorestart</kbd> This is useful in case we wish to run 1-time scripts and don’t want the process manager to restart our script in case it’s completed running.
-- 7. <kbd>pm2 start index.js --exp-backoff-restart-delay=100</kbd> A new restart mode has been implemented on PM2 Runtime, making your application restarts in a smarter way. Instead of restarting your application like crazy when exceptions happens (e.g. database is down), the exponential backoff restart will increase incrementaly the time between restarts, reducing the pressure on your DB or your external provider… Pretty easy to use
+- <kbd>pm2 start index.js --name Process_Name</kbd> gives the process a specific name
+- <kbd>pm2 start index.js --max-memory-restart 2G</kbd> change the maximum allowed memory, before the process restarts (default 100M / 1G)
+- <kbd>pm2 start index.js --cron-restart="0 0 * * *"</kbd> Restart the process every day at 0:0 , using [cronjob](--cron-restart="0 0 * * *") rules...
+- <kbd>pm2 start index.js --watch</kbd> This auto restarts a process, on file changes
+- <kbd>pm2 start index.js --restart-delay=3000</kbd> Set a delay between auto restart with the Restart Delay strategy
+- <kbd>pm2 start index.js --no-autorestart</kbd> This is useful in case we wish to run 1-time scripts and don’t want the process manager to restart our script in case it’s completed running.
+- <kbd>pm2 start index.js --exp-backoff-restart-delay=100</kbd> A new restart mode has been implemented on PM2 Runtime, making your application restarts in a smarter way. Instead of restarting your application like crazy when exceptions happens (e.g. database is down), the exponential backoff restart will increase incrementaly the time between restarts, reducing the pressure on your DB or your external provider… Pretty easy to use
 
 # Using a Configuration File
 When managing multiple applications with PM2, use a JS configuration file to organize them
-- 1. <kbd>pm2 init simple</kbd>This will generate a sample `ecosystem.config.js`
+- <kbd>pm2 init simple</kbd>This will generate a sample `ecosystem.config.js`
 ```js
 module.exports = {
   apps : [{
