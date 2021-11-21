@@ -79,10 +79,9 @@
 > 1. <kbd>pm2 start index.js --exp-backoff-restart-delay=100</kbd> A new restart mode has been implemented on PM2 Runtime, making your application restarts in a smarter way. Instead of restarting your application like crazy when exceptions happens (e.g. database is down), the exponential backoff restart will increase incrementaly the time between restarts, reducing the pressure on your DB or your external provider… Pretty easy to use
 
 # Using a Configuration File
-> When managing multiple applications with PM2, use a JS configuration file to organize them
-> 1. <kbd></kbd>
-> 1. <kbd>pm2 init simple</kbd>This will generate a sample `ecosystem.config.js`
-> ```js
+>>> When managing multiple applications with PM2, use a JS configuration file to organize them
+1. <kbd>pm2 init simple</kbd>This will generate a sample `ecosystem.config.js`
+```js
 module.exports = {
   apps : [{
     name   : "app1",
@@ -90,8 +89,8 @@ module.exports = {
   }]
 }
 ```
-> Now start the processes via: <kbd>pm2 start ecosystem.config.js</kbd> This will apply all options inside of the file!
-> Example completed file: [All options](https://pm2.keymetrics.io/docs/usage/application-declaration/)
+Now start the processes via: <kbd>pm2 start ecosystem.config.js</kbd> This will apply all options inside of the file!
+Example completed file: [All options](https://pm2.keymetrics.io/docs/usage/application-declaration/)
 ```js
 module.exports = {
   apps : [{
