@@ -103,3 +103,20 @@ module.exports = {
   }]
 };
 ```
+
+# IMPORTANT INFOS:
+
+pm2 is making many logs, you should regularly clear them if u wanna save storage!
+To clear them type:
+
+```
+pm2 flush
+```
+
+here is an automated script-module which clears those automatically every X time (cronjob timing system)
+```
+pm2 install pm2-logrotate
+pm2 set pm2-logrotate:max_size 10M
+pm2 set pm2-logrotate:compress true
+pm2 set pm2-logrotate:rotateInterval '0 */1 * * *'
+```
