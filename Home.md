@@ -28,6 +28,7 @@
     - [1.12 User Information and Management](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.12-User-Information-and-Management)
     - [1.13 Speedtest](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/1.13-Speedtest)
     - [1.14 Clear Cache](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/1.14-Clear-Cache)
+    - [1.15 Disable Sleeping Processes (Suspending)](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/1.15-Disable-Sleeping-Processes-(Suspending))
 
 ***
 
@@ -45,6 +46,7 @@
         - [*3.3.1 pip*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.3.1-pip)
         - [*3.3.2 pip3*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.3.2-pip3)
         - [*3.3.3 Python3.9*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.3.3-python3.9)
+        - [*3.3.4 Python3.10*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.3.4-python3.10)
     - [3.4 FFMPEG](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.4-ffmpeg)
     - [3.5 Java](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5-java)
         - [*3.5.1 Java 8*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.1-java-8)
@@ -52,8 +54,15 @@
         - [*3.5.3 Java 13*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.3-java-13)
         - [*3.5.4 Java 15*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.4-java-15)
         - [*3.5.5 Java 16*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.5-java-16)
-        - [*3.5.6 Troubleshooting*](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/3.5.6-Troubleshooting)
+        - [*3.5.6 Java 17*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.6-java-17)
+        - [*3.5.7 Java 18*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.7-java-18)
+        - [*3.5.8 Troubleshooting*](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/3.5.8-Troubleshooting)
     - [3.6 Lighttpd with php](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.6-Lighttpd-with-php)
     - [3.7 Git](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.7-Git)
+    - [3.8 Apache Webserver](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8-apache-webserver)
+        - [*3.8.1 MySQL*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8.1-mysql)
+        - [*3.8.2 PHP*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8.2-php)
+        - [*3.8.3 SSL Https*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8.3-ssl-https)
 - [4 pm2 Tutorial](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/4-pm2-tutorial)
-- [5 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/5-support-me)
+- [5 Mongodb (Database)](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/5-Mongodb-Database)
+- [6 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/6-support-me)
