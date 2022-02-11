@@ -55,4 +55,5 @@
         - [*3.8.2 PHP*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8.2-php)
         - [*3.8.3 SSL Https*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.8.3-ssl-https)
 - [4 pm2 Tutorial](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/4-pm2-tutorial)
-- [5 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/5-support-me)
+- [5 Mongodb (Database)](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/5-Mongodb-Database)
+- [6 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/6-support-me)
