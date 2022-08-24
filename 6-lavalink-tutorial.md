@@ -136,6 +136,10 @@ there are multiple, just find the name of the one where your ipv6 Block is in!
 
 ```
 ndppd -d -c /etc/ndppd.conf
+# Restart: systemctl restart ndppd
+# Stop: systemctl stop ndppd
+# Status : systemctl status ndppd
+# Start: systemctl start ndppd
 ```
 
 If apt-install fails do this:
