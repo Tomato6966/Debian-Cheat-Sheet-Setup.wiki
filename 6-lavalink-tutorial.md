@@ -69,3 +69,80 @@ And then connect with a client-wrapper [list](https://github.com/freyacodes/Lava
 
 Start using ipv6 routating, to prevent an ip ban from youtube!
 check [here](https://github.com/freyacodes/Lavalink/issues/369) for more infos
+
+## How to do ip routing notes:
+
+First enable allowments for ipv6
+
+```
+# Enable now
+sysctl -w net.ipv6.ip_nonlocal_bind=1
+# Persist for next boot
+echo 'net.ipv6.ip_nonlocal_bind = 1' >> /etc/sysctl.conf
+```
+
+replace 1234:1234:1234::/64 with your BLOCK (e.g.2a01:12ab:12::/64), if it's a /48 then it's 1234:1234:1234::/48 ofc.
+
+```
+ip -6 route replace local 1234:1234:1234::/64 dev lo
+```
+Don't know how to route it with netplan / interfaces? Ask your provider or do:
+```
+ip add add local 1234:1234:1234::/64 dev lo
+```
+
+Test the config
+
+```
+# Test that IPv6 works in the first place
+ping6 google.com
+
+# If you have the IPv6 block 1234:1234:1234::/48
+# You should be able to use any of the IPs within that block
+ping6 -I 1234:1234:1234:: -c 2 google.com
+ping6 -I 1234:1234:1234::1 -c 2 google.com
+ping6 -I 1234:1234:1234::2 -c 2 google.com
+ping6 -I 1234:1234:1234:dead:beef:1234:1234 -c 2 google.com
+```
+
+**IF you get could not assign requested address, then it's not routed to your system..**
+
+**IF YOU GET 100% PACKET LOSS THEN EVERYTHING IS OKAY DO THE FOLLOWING:**
+```
+# Install routing proxy
+sudo apt-get -y install ndppd
+# Create / edit it's config file
+nano /etc/ndppd.conf
+# Next paste the following: again replace the block with your block
+
+route-ttl 30000 
+
+proxy enp1s0 { # your interface name
+   router no # If it should send router bit | default: yes
+   timeout 500 # How long (in ms) it waits to assign a request address (lower == faster but more unstable) | default: 500
+   ttl 30000 # How long (in ms) it caches an Ip Address (for lavalink you can def. set this one to 3600000 | default: 30000
+   rule 1234:1234:1234::/64 {
+       static # to respond immediatelly
+   }
+}
+```
+
+Before saving replace `enp1s0` with your interface block name
+
+It's findable with: ip addr
+there are multiple, just find the name of the one where your ipv6 Block is in!
+
+**NOW START ndppd**
+
+```
+ndppd -d -c /etc/ndppd.conf
+```
+
+If apt-install fails do this:
+```
+wget http://data.vshell.net/files/ndppd-0.2.5.tar.gz
+tar -zxvf ndppd-0.2.5.tar.gz
+cd ndppd-0.2.5
+make
+make install
+```
