@@ -121,7 +121,7 @@ proxy enp1s0 { # your interface name
    router no # If it should send router bit | default: yes
    timeout 500 # How long (in ms) it waits to assign a request address (lower == faster but more unstable) | default: 500
    ttl 30000 # How long (in ms) it caches an Ip Address (for lavalink you can def. set this one to 3600000 | default: 30000
-   rule 1234:1234:1234::/64 {
+   rule 1234:1234:1234::/64{
        static # to respond immediatelly
    }
 }
@@ -145,4 +145,18 @@ tar -zxvf ndppd-0.2.5.tar.gz
 cd ndppd-0.2.5
 make
 make install
+```
+
+
+How does my /etc/ndppd.conf look like?
+```
+route-ttl 3600000 
+proxy enp1s0 {
+   router yes
+   timeout 50
+   ttl 3600000 
+   rule 2423:2220:123:1234::/64{
+       static
+   }
+}
 ```
