@@ -81,7 +81,7 @@ sysctl -w net.ipv6.ip_nonlocal_bind=1
 echo 'net.ipv6.ip_nonlocal_bind = 1' >> /etc/sysctl.conf
 ```
 
-replace 1234:1234:1234::/64 with your BLOCK (e.g.2a01:12ab:12::/64), if it's a /48 then it's 1234:1234:1234::/48 ofc.
+replace `1234:1234:1234::/64` with your BLOCK (e.g. `2a01:12ab:12::/64`), if it's a /48 then it's `1234:1234:1234::/48` ofc.
 
 ```
 ip -6 route replace local 1234:1234:1234::/64 dev lo
