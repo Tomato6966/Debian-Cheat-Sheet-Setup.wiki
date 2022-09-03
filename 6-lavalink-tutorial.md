@@ -7,14 +7,17 @@
 - Lavalink is an open-source Discord Queue Manager and Audioplayer, as well as scraper.
 
 # Installation
-- First download the [Lavalink executeable File](https://github.com/freyacodes/Lavalink/releases/download/3.5-rc1/Lavalink.jar): [from the releases page](https://github.com/freyacodes/Lavalink/releases)
+- First download the [Lavalink executeable File](https://github.com/freyacodes/Lavalink/releases/download/3.5/Lavalink.jar): [from the releases page](https://github.com/freyacodes/Lavalink/releases)
 ```
-wget https://github.com/freyacodes/Lavalink/releases/download/3.5-rc4/Lavalink.jar
+wget https://github.com/freyacodes/Lavalink/releases/download/3.5/Lavalink.jar
 ```
-- Then download my [example **configuration File** application.yml](https://raw.githubusercontent.com/Tomato6966/Debian-Cheat-Sheet-Setup/main/application.yml)
+- Then download my [example **configuration File** application.yml](https://raw.githubusercontent.com/Tomato6966/Debian-Cheat-Sheet-Setup/main/application.yml) | [Example application.yml from official repo - LINK](https://github.com/freyacodes/Lavalink/blob/master/LavalinkServer/application.yml.example)
 ```
 wget https://raw.githubusercontent.com/Tomato6966/Debian-Cheat-Sheet-Setup/main/application.yml
 ```
+*Make sure the file-name is equal to: `application.yml`*
+
+# Plugins Example
 - Then download all the available Plugins: [List & Infos](https://github.com/freyacodes/Lavalink/blob/dev/PLUGINS.md#lavalink-plugins=) and put them in ./plugins
 ```
 mkdir plugins && cd plugins
