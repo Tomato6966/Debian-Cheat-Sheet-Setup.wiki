@@ -17,6 +17,9 @@ wget https://raw.githubusercontent.com/Tomato6966/Debian-Cheat-Sheet-Setup/main/
 ```
 *Make sure the file-name is equal to: `application.yml`*
 
+**NOTE:** If you don't wanna use the spotify plugin, then remove it from MY EXAMPLE application.yml 
+> other wise you'd get errors. as far this is just a note-cheatsheet FOR ME
+
 # Plugins Example
 - Then download all the available Plugins: [List & Infos](https://github.com/freyacodes/Lavalink/blob/dev/PLUGINS.md#lavalink-plugins=) and put them in ./plugins
 ```
