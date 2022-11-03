@@ -58,4 +58,7 @@
 - [4 pm2 Tutorial](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/4-pm2-tutorial)
 - [5 Mongodb (Database)](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/5-Mongodb-Database)
 - [6 lavalink Tutorial](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/6-lavalink-tutorial)
-- [7 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/7-support-me)
+- [7 Linux Security](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/7-Linux-Security)
+    - [7.1 Firewall Security-Setup](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/7.1-Firewall-Security-Setup)
+    - [7.2 Tarpit False-Login loop](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/7.2-Tarpit-False-Login-loop)
+- [8 Support Me](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/8-support-me)
