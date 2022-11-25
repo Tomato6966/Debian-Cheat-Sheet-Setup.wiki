@@ -59,6 +59,7 @@ storage:
   dbPath: /var/lib/mongodb
   journal:
     enabled: true
+  engine: "wiredTiger"
   wiredTiger:
     engineConfig:
       cacheSizeGB: 8 # Size of RAM CACHE (Default: 0.5*(50% - 1))
