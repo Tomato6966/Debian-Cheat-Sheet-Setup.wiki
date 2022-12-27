@@ -13,6 +13,7 @@
     - [1.6 File Permissions](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.6-File-Permissions)
     - [1.7 Networking](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.7-Networking)
     - [1.8 Archives (Tar Files)](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.8-Archives-(Tar-Files))
+        - [1.8.1 Zips (and unzipping)](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/1.8.1-Zips)
     - [1.9 Search](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.9-Search)
     - [1.10 File Transfers](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.10-File-Transfers)
     - [1.11 Disk Usage](https://github.com/Tomato6966/how-to-setup-your-linux-server/wiki/1.11-Disk-Usage)
