@@ -89,7 +89,16 @@ First enable allowments for ipv6
 # Enable now
 sysctl -w net.ipv6.ip_nonlocal_bind=1
 # Persist for next boot
-echo 'net.ipv6.ip_nonlocal_bind = 1' >> /etc/sysctl.conf
+echo 'net.ipv6.ip_nonlocal_bind=1' >> /etc/sysctl.conf
+```
+
+More ipv6 Settings for your sysctl.conf file which are recommended:
+
+```
+sysctl -w net.ipv6.conf.all.autoconf=0
+sysctl -w net.ipv6.conf.all.accept_ra=0
+echo 'net.ipv6.conf.all.autoconf=0' >> /etc/sysctl.conf
+echo 'net.ipv6.conf.all.accept_ra=0' >> /etc/sysctl.conf
 ```
 
 replace `1234:1234:1234::/64` with your BLOCK (e.g. `2a01:12ab:12::/64`), if it's a /48 then it's `1234:1234:1234::/48` ofc.
