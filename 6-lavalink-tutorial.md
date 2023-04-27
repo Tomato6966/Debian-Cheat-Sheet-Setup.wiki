@@ -7,9 +7,9 @@
 - Lavalink is an open-source Discord Queue Manager and Audioplayer, as well as scraper.
 
 # Installation
-- First download the [Lavalink executeable File](https://github.com/freyacodes/Lavalink/releases/download/3.6.2/Lavalink.jar): [from the releases page](https://github.com/freyacodes/Lavalink/releases)
+- First download the [Lavalink executeable File](https://github.com/freyacodes/Lavalink/releases/download/3.7.5/Lavalink.jar): [from the releases page](https://github.com/freyacodes/Lavalink/releases)
 ```
-wget https://github.com/freyacodes/Lavalink/releases/download/3.6.2/Lavalink.jar
+wget https://github.com/freyacodes/Lavalink/releases/download/3.7.5/Lavalink.jar
 ```
 - Then download my [example **configuration File** application.yml](https://raw.githubusercontent.com/Tomato6966/Debian-Cheat-Sheet-Setup/main/application.yml) | [Example application.yml from official repo - LINK](https://github.com/freyacodes/Lavalink/blob/master/LavalinkServer/application.yml.example)
 ```
