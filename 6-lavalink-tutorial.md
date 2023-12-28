@@ -184,3 +184,49 @@ proxy enp1s0 {
    }
 }
 ```
+
+A script for all of that:
+```sh
+#!/bin/bash
+read -p "enter the ipv6 Block with suffix (e.g. 1234:204:7cde::/48 / 1234:204:7cde:1234::/64): " ipBlock
+
+echo "sysctl -w net.ipv6.ip_nonlocal_bind=1"
+sysctl -w net.ipv6.ip_nonlocal_bind=1
+
+echo "sysctl -w net.ipv6.conf.all.autoconf=0"
+sysctl -w net.ipv6.conf.all.autoconf=0
+
+echo "sysctl -w net.ipv6.conf.all.accept_ra=0"
+sysctl -w net.ipv6.conf.all.accept_ra=0
+
+echo "ip add add local $ipBlock dev lo"
+ip add add local $ipBlock dev lo
+
+echo "ip -6 route replace local $ipBlock dev lo"
+ip -6 route replace local $ipBlock dev lo
+
+read -p "ipv6 configuration commands executed, wanna test it? (y / n): " yn
+
+case $yn in
+        [yY] )  echo "now testing the ipv6";
+                break;;
+        [nN] )
+                exit;;
+        * ) echo invalid response;
+                exit 1;;
+esac
+
+# define blocks
+ipBlockUse=${ipBlock::-3}
+ipBlockUse2="${ipBlock::-3}1234:1234"
+ipBlockUse3="${ipBlock::-3}dead:beef"
+ipBlockUse4="${ipBlock::-3}deaf:1234:beef"
+# loop over the blocks
+for i in $ipBlockUse $ipBlockUse2 $ipBlockUse3 $ipBlockUse4
+  do
+    echo "Now testing the Ipv6 / Block: $i"
+    ping6 -I $i -c 2 google.com
+  done
+
+echo "done testing"
+```
