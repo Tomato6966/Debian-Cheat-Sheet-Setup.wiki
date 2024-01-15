@@ -185,7 +185,8 @@ proxy enp1s0 {
 }
 ```
 
-A script for all of that:
+# Ipv6 Setup Script
+If you'd like to do all that within a script, simply copy the following code into a `setupIpv6.sh` file (make sure to do `chmod +rwx setupIpv6.sh`):
 ```sh
 #!/bin/bash
 read -p "enter the ipv6 Block with suffix (e.g. 1234:204:7cde::/48 / 1234:204:7cde:1234::/64): " ipBlock
