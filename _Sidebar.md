@@ -51,6 +51,7 @@
         - [*3.5.6 Java 17*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.6-java-17)
         - [*3.5.7 Java 18*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.7-java-18)
         - [*3.5.8 Java 20*](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.5.8-java-20)
+        - [*3.5.9 Java 25 (Azul)*](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/Java%E2%80%9025-(Azul))
         - [*3.5.9 Troubleshooting*](https://github.com/Tomato6966/Debian-Cheat-Sheet-Setup/wiki/3.5.8-Troubleshooting)
     - [3.6 Lighttpd with php](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.6-Lighttpd-with-php)
     - [3.7 Git](https://github.com/Tomato6966/Debian-Cheat-Sheat-Setup/wiki/3.7-Git)
